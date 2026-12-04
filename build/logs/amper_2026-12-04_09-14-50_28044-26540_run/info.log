@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:03.668 INFO  :ReveilProjet:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilProjet' for platform 'jvm'...
+00:04.823 INFO  :ReveilProjet:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+00:10.592 INFO  :ReveilProjet:compileJvm  MessagesKt                Compilation successful for 'ReveilProjet' [jvm]

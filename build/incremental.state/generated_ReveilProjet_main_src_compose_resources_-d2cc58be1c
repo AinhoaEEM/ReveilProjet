@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilProjet\\build\\generated\\ReveilProjet\\main\\src\\compose\\resources\\accessors",
+        "makeAccessorsPublic": "false",
+        "packageName": "\"reveilprojet.generated.resources\"",
+        "packagingDir": "\"composeResources/reveilprojet.generated.resources/\"",
+        "resClassName": "\"Res\""
+    },
+    "inputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilProjet\\build\\generated\\ReveilProjet\\main\\preparedComposeResources"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilProjet\\build\\generated\\ReveilProjet\\main\\preparedComposeResources": "MISSING"
+    },
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,17 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilProjet\\build\\artifacts\\JvmResourcesDirArtifact\\ReveilProjetmain"
+    },
+    "inputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilProjet\\build\\artifacts\\MergedPreparedComposeResourcesDirArtifact\\ReveilProjetjvm"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilProjet\\build\\artifacts\\MergedPreparedComposeResourcesDirArtifact\\ReveilProjetjvm": "MISSING"
+    },
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,18 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilProjet\\build\\generated\\ReveilProjet\\main\\src\\compose\\resources\\commonResClass",
+        "makeAccessorsPublic": "false",
+        "packageName": "\"reveilprojet.generated.resources\"",
+        "packagingDir": "\"composeResources/reveilprojet.generated.resources/\"",
+        "resClassName": "\"Res\"",
+        "shouldGenerateCode": "false"
+    },
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
